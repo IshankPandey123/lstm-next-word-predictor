@@ -2,6 +2,7 @@
 
 An end-to-end Deep Learning & Natural Language Processing (NLP) application that predicts the next word in a sentence sequence based on language models trained on Shakespeare's play *Hamlet*. Featuring a trained Gated Recurrent Unit (GRU) / LSTM neural network with Keras/TensorFlow and an interactive web interface powered by Streamlit.
 
+**[Try the Live Demo](https://lstm-next-word-predictor-eipybe2ycssatz7ht2r53j.streamlit.app/)**
 ---
 
 ## 📌 Table of Contents
